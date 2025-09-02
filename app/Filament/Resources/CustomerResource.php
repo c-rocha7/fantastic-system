@@ -44,7 +44,7 @@ class CustomerResource extends Resource
                     ->icon('heroicon-o-document')
                     ->modalContent(function ($record) {
                         // return view('livewire.pdf-viewer-modal', ['pdfUrl' => $record->pdf_path]);
-                        return view('livewire.pdf-viewer-modal', ['pdfUrl' => 'https://minio.siriema.imasul.ms.gov.br/siriemav2php/processo/analise/deferimento/cartaImagem/Documento_carta_imagem_0000001/2025_20250831_122303.pdf']);
+                        return view('livewire.pdf-viewer-modal', ['pdfUrl' => 'https://pdftron.s3.amazonaws.com/downloads/pl/webviewer-demo.pdf']);
                     })
                     ->modalHeading('Visualizar PDF')
                     ->modalWidth('7xl'),
