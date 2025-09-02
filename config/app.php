@@ -123,4 +123,7 @@ return [
         'store' => env('APP_MAINTENANCE_STORE', 'database'),
     ],
 
+    'pdftron' => [
+        'key' => env('KEY_PDF_TRON', 'YOUR_PDF_TRON_KEY'),
+    ],
 ];
